@@ -1,6 +1,13 @@
 {
   "stories": [],
   "versions": [],
-  "backups": [],
+  "backups": [
+    {
+      "timestamp": 1765365072078,
+      "localPath": "...\\Documents\\Babel/babel-2025-12-10.backup.zip",
+      "cloudProviders": [],
+      "id": "d69c3c72-253c-4d54-9e53-e1b866208e7c"
+    }
+  ],
   "activity": []
 }
